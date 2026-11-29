@@ -95,5 +95,11 @@
     "unbind": {
       "ctrl-i": "pane::GoForward"
     }
+  },
+  {
+    "context": "Editor",
+    "unbind": {
+      "ctrl-;": "editor::ToggleLineNumbers"
+    }
   }
 ]
