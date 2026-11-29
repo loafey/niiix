@@ -7,7 +7,7 @@
   },
   "text_rendering_mode": "platform_default",
   "agent_ui_font_family": ".ZedSans",
-  "vim_mode": false,
+  "vim_mode": true,
   "disable_ai": true,
   "icon_theme": "Material Icon Theme",
   "theme": "Ayu Mirage",
@@ -16,7 +16,7 @@
   "ui_font_family": "Fira Code",
   "buffer_font_size": 13,
   "buffer_font_weight": 350.0,
-  "buffer_font_family": "Fira Code",
+  "buffer_font_family": "FiraCode Nerd Font",
   "edit_predictions": {
     "provider": "none",
     "disabled_globs": [
