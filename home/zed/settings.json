@@ -7,7 +7,7 @@
   },
   "text_rendering_mode": "platform_default",
   "agent_ui_font_family": ".ZedSans",
-  "vim_mode": true,
+  "vim_mode": false,
   "disable_ai": true,
   "icon_theme": "Material Icon Theme",
   "theme": "Ayu Mirage",
