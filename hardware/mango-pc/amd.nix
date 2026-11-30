@@ -28,7 +28,7 @@
 
   boot.initrd.kernelModules = [ "amdgpu" ];
   boot.blacklistedKernelModules = [ ];
-  boot.kernelParams = [ ];
+  boot.kernelParams = [ "amdgpu.aspm=0" ];
 
   # Load nvidia driver for Xorg and Wayland
   services.xserver.videoDrivers = [ "amdgpu" ];
