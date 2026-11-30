@@ -27,7 +27,7 @@
     "ntsync"
   ];
   boot.extraModulePackages = [ ];
-  # boot.kernelPackages = pkgs.linuxPackages_latest;
+  boot.kernelPackages = pkgs.linuxPackages_latest;
 
   fileSystems."/" = {
     device = "/dev/disk/by-uuid/c9e44d3e-2eb2-42aa-af9d-66d82f89556f";
