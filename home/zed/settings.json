@@ -77,7 +77,7 @@
     "enabled": false
   },
   "toolbar": {
-    "breadcrumbs": false,
+    "breadcrumbs": true,
     "quick_actions": false,
     "selections_menu": false,
     "agent_review": false
