@@ -110,7 +110,7 @@
 
   programs.nix-index-database.comma.enable = true;
   programs.command-not-found.enable = false;
-  programs.gamemode.enable = true;
+  # programs.gamemode.enable = true;
   programs.zsh.enable = true;
   programs.obs-studio.enableVirtualCamera = true;
 
