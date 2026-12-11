@@ -30,12 +30,9 @@ let
         pkief.material-icon-theme
         myriad-dreamin.tinymist
         jnoortheen.nix-ide
-        ms-vsliveshare.vsliveshare
         qwtel.sqlite-viewer
         wakatime.vscode-wakatime
         ms-vscode.hexeditor
-        ms-azuretools.vscode-docker
-        ms-vscode-remote.remote-ssh
         mkhl.direnv
         llvm-vs-code-extensions.vscode-clangd
         llvm-vs-code-extensions.lldb-dap
