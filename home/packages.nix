@@ -49,6 +49,7 @@
       okteta
       keepassxc
       nextcloud-client
+      ardour
     ]
     ++ inputs.git-flakes.packages."${pkgs.system}";
 }
