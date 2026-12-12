@@ -50,6 +50,8 @@
       keepassxc
       nextcloud-client
       ardour
+      zrythm
+      qjackctl
     ]
     ++ inputs.git-flakes.packages."${pkgs.system}";
 }

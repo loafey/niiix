@@ -43,6 +43,7 @@
       ./zed
       ./lldb
       ./helix
+      ./fluidsynth
     ]
     ++ serverSoftware;
 
