@@ -63,6 +63,7 @@
       "dialout"
       "libvirtd"
       "wireshark"
+      "jackaudio"
     ];
     shell = pkgs.zsh;
     packages = [ ];
