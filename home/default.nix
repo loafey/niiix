@@ -43,7 +43,7 @@
       ./zed
       ./lldb
       ./helix
-      ./fluidsynth
+      ./music
     ]
     ++ serverSoftware;
 
