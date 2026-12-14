@@ -17,7 +17,6 @@
     };
     forgejo = import ./forgejo.nix;
     jellybean = import ./jellybean.nix;
-    badger = import ./badger.nix;
     uptime-kuma = import ./uptime-kuma.nix;
     navi = (import ./navi.nix { inherit config; });
     rss = (import ./rss.nix { inherit config; });
