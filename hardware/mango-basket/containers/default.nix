@@ -22,13 +22,6 @@
     rss = (import ./rss.nix { inherit config; });
     karakeep = (import ./karakeep.nix { inherit config; });
     nextcloud = import ./nextcloud.nix;
-    trilium = (
-      import ./trilium.nix {
-        inherit config;
-        inherit inputs;
-        system = pkgs.system;
-      }
-    );
     mumriken = (import ./mumriken.nix);
     caddy = import ./caddy.nix;
     loafey = (import ./loafey.nix { inherit config; });
