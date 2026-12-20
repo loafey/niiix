@@ -49,6 +49,7 @@
       okteta
       keepassxc
       nextcloud-client
+      iloader
     ]
     ++ inputs.git-flakes.packages."${pkgs.system}";
 }

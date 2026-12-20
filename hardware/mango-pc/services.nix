@@ -52,6 +52,8 @@
   geoclue2.geoProviderUrl = "https://api.beacondb.net/v1/geolocate";
   avahi.enable = true;
 
+  usbmuxd.enable = true;
+
   # cloudflared = {
   #   enable = true;
   #   tunnels = {
