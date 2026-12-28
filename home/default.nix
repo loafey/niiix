@@ -44,6 +44,7 @@
       ./lldb
       ./helix
       ./music
+      ./bench
     ]
     ++ serverSoftware;
 

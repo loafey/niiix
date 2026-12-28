@@ -19,12 +19,16 @@
       vulkan-extension-layer
       mesa
       vulkan-tools
+      rocmPackages.clr.icd
     ];
   };
 
   virtualisation.libvirtd.enable = true;
   programs.virt-manager.enable = true;
-  hardware.amdgpu.overdrive.enable = true;
+  hardware.amdgpu = {
+    opencl.enable = true;
+    overdrive.enable = true;
+  };
 
   boot.initrd.kernelModules = [ "amdgpu" ];
   boot.blacklistedKernelModules = [ ];
