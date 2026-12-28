@@ -50,6 +50,7 @@
       keepassxc
       nextcloud-client
       iloader
+      monero-gui
     ]
     ++ inputs.git-flakes.packages."${pkgs.system}";
 }

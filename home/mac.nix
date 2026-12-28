@@ -22,6 +22,7 @@
     act
     tart
     ripgrep
+    xmrig
   ];
 
   imports = [

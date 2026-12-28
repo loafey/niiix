@@ -30,6 +30,7 @@
       };
       woof.file = ./secrets/woof.age;
       grafana.file = ./secrets/grafana.age;
+      monero-mining.file = ./secrets/monero-mining.age;
     };
   };
 

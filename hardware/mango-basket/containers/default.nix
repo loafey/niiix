@@ -25,6 +25,7 @@
     mumriken = (import ./mumriken.nix);
     caddy = import ./caddy.nix;
     loafey = (import ./loafey.nix { inherit config; });
+    mine-test = (import ./mine-test.nix { inherit config; });
   };
 
   # services.forgejo-runner = import ./forgejo-runner.nix pkgs;

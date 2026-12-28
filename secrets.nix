@@ -5,4 +5,5 @@ in
   "hardware/mango-basket/secrets/woof.age".publicKeys = [ loafey ];
   "hardware/mango-basket/secrets/rss.age".publicKeys = [ loafey ];
   "hardware/mango-basket/secrets/grafana.age".publicKeys = [ loafey ];
+  "hardware/mango-basket/secrets/monero-mining.age".publicKeys = [ loafey ];
 }
