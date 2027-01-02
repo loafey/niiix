@@ -94,6 +94,9 @@
       # externalInterface = "eno1";
       # enableIPv6 = true;
     };
+    nameservers = [
+      "100.126.246.123"
+    ];
   };
 
   # fileSystems."/tmp/net_cls" = {
